@@ -1,7 +1,5 @@
+#Change Log:
+Changed Nav Drawer menu
+Changed the width of nav drawer
+![](https://drive.google.com/file/d/0By2g3SV1qz5Tb2lGZHRNaXpzVkk/view?usp=sharing)
 
-
-## Current status:
-Navigation drawer is completed but size is not suitable
-
-### Note: remove that error
-![](http://img.ctrlv.in/img/16/01/13/56967d6d6af02.png)
